@@ -14,10 +14,10 @@ Here is an [Origami database](https://oriwiki.com/)
 **This project consists of:**
 
 **COGNITIVE MODEL CREATION AND COMPUTER SIMULATION**
-1)  a)create a system to enable users to upload an algorithm (exact syntax to be decided)
-    b) from the algorithm generate a 3D visual image animation of the folding process from begin to end
-       (so that humans can follow it) - This is a computer simulation of a origami making-
-2)  a) based on the total number of algorithms in the system databse, generate a novel origami design which is not yet in  the system (possibly using a generative ANN?)
+1) create a system to enable users to upload an algorithm (exact syntax to be decided)
+   from the algorithm generate a 3D visual image animation of the folding process from beginning to end
+       (so that humans can follow it) - This is a computer simulation of an origami making-
+2) based on the total number of algorithms in the system database, generate a novel origami design that is not yet in  the system (possibly using a generative ANN?)
 
 **POSSIBLY USING THE MODEL AND SIMULATION TO TRAIN A ROBOT TO MAKE ORIGAMIS BASED ON GIVEN INSTRUCTION AND TO GENERATE NEW ORIGAMIS**
 
